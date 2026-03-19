@@ -185,16 +185,15 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 Have questions or feedback? 
 
-- 📧 Email: your-email@example.com
-- 🐦 Twitter: [@yourhandle](https://twitter.com/yourhandle)
-- 💼 LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
+- 📧 Email: nazmulfarooquee@gmail.com
+- 💼 LinkedIn: [Nazmul Farooquee](https://www.linkedin.com/in/nazmul-farooquee-mba-0b433b1b/)
 
 ---
 
 <div align="center">
 
-**⭐ If this project helped you save money on your electricity bill, give it a star! ⭐**
+**⭐ If this project helped you save money, give it a star! ⭐**
 
-Made with ❤️ by [Your Name](https://github.com/username)
+Made with ❤️ by [Nazmul Farooquee](https://www.linkedin.com/in/nazmul-farooquee-mba-0b433b1b/)
 
 </div>
