@@ -1,0 +1,30 @@
+name: Deploy to Streamlit Cloud
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Setup Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.9'
+    
+    - name: Install dependencies
+      run: |
+        pip install -r requirements.txt
+    
+    - name: Deploy to Streamlit Cloud
+      uses: streamlit/streamlit-app-action@v0
+      with:
+        app-name: energy-insights-calculator
+        app-path: app_calculator.py
+        repo: username/energy-insights
+        token: ${{ secrets.STREAMLIT_TOKEN }}
