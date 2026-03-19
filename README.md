@@ -19,17 +19,17 @@
 ### 💰 **Bill Calculator** ⭐ *Most Popular*
 **Build your electricity usage from scratch and see exactly how your bill is calculated**
 
-👉 [Try Now →](https://share.streamlit.io/username/energy-insights/main/app_calculator.py)
+👉 [Try Now →](https://yda3sk4nw7sotsqybmgnga.streamlit.app/)
+
+### 📱 **Mobile Dashboard** ⭐ *Mobile-Optimized*
+**Phone-optimized daily monitoring with thumb-friendly interface**
+
+👉 [Try Now →](https://lpvnonjlrygxvkjyi96gcx.streamlit.app/)
 
 ### 🧮 **Bill Simulator**
 **Get personalized savings recommendations**
 
 👉 [Try Now →](https://share.streamlit.io/username/energy-insights/main/app_simulator.py)
-
-### 📱 **Mobile Dashboard**
-**Phone-optimized daily monitoring**
-
-👉 [Try Now →](https://share.streamlit.io/username/energy-insights/main/app_mobile.py)
 
 ---
 

@@ -21,10 +21,50 @@ jobs:
       run: |
         pip install -r requirements.txt
     
-    - name: Deploy to Streamlit Cloud
+    - name: Deploy Bill Calculator
       uses: streamlit/streamlit-app-action@v0
       with:
         app-name: energy-insights-calculator
         app-path: app_calculator.py
-        repo: username/energy-insights
+        repo: Najam0786/Energy-Insights-
+        token: ${{ secrets.STREAMLIT_TOKEN }}
+    
+    - name: Deploy Mobile Dashboard
+      uses: streamlit/streamlit-app-action@v0
+      with:
+        app-name: energy-insights-mobile
+        app-path: app_mobile.py
+        repo: Najam0786/Energy-Insights-
+        token: ${{ secrets.STREAMLIT_TOKEN }}
+    
+    - name: Deploy Bill Simulator
+      uses: streamlit/streamlit-app-action@v0
+      with:
+        app-name: energy-insights-simulator
+        app-path: app_simulator.py
+        repo: Najam0786/Energy-Insights-
+        token: ${{ secrets.STREAMLIT_TOKEN }}
+    
+    - name: Deploy Premium Dashboard
+      uses: streamlit/streamlit-app-action@v0
+      with:
+        app-name: energy-insights-premium
+        app-path: app_premium.py
+        repo: Najam0786/Energy-Insights-
+        token: ${{ secrets.STREAMLIT_TOKEN }}
+    
+    - name: Deploy User-Friendly
+      uses: streamlit/streamlit-app-action@v0
+      with:
+        app-name: energy-insights-user-friendly
+        app-path: app_user_friendly.py
+        repo: Najam0786/Energy-Insights-
+        token: ${{ secrets.STREAMLIT_TOKEN }}
+    
+    - name: Deploy Enhanced
+      uses: streamlit/streamlit-app-action@v0
+      with:
+        app-name: energy-insights-enhanced
+        app-path: app_enhanced.py
+        repo: Najam0786/Energy-Insights-
         token: ${{ secrets.STREAMLIT_TOKEN }}

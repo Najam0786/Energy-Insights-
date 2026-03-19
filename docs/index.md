@@ -21,13 +21,29 @@
 ### 💰 **Bill Calculator** ⭐ *Most Popular*
 **Build your electricity usage from scratch and see exactly how your bill is calculated**
 
-👉 **[Try Live Calculator →](https://share.streamlit.io/username/energy-insights/main/app_calculator.py)**
+👉 **[Try Live Calculator →](https://yda3sk4nw7sotsqybmgnga.streamlit.app/)**
 
 🔥 **Features:**
 - Add 15+ real appliances with actual power ratings
 - Configure your peak/off-peak tariff
 - See real-time bill calculation as you add appliances
 - Identify high-cost appliances instantly
+
+### 📱 **Mobile Dashboard** ⭐ *Mobile-Optimized*
+**Phone-optimized daily monitoring with thumb-friendly interface**
+
+👉 **[Try Mobile Dashboard →](https://lpvnonjlrygxvkjyi96gcx.streamlit.app/)**
+
+📱 **Features:**
+- Thumb-friendly 44px touch targets
+- Large, readable text (2.5rem fonts)
+- 4-tab mobile interface design
+- Real-time peak/off-peak alerts
+
+### 🧮 **Bill Simulator**
+**Get personalized savings recommendations**
+
+👉 **[Try Bill Simulator →](https://share.streamlit.io/username/energy-insights/main/app_simulator.py)**
 - Calculate savings by shifting to off-peak times
 
 ---
